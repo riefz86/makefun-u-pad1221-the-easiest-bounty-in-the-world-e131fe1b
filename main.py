@@ -12,6 +12,10 @@ import os
 import sys
 
 WORD = "psithurism"
+# Why this word: it names the sound of wind whispering through trees —
+# a real, rare word that lands in one breath (beauty + strangeness),
+# needs no context to feel, and is not the obvious first word anyone
+# reaches for (serendipity, petrichor). One breath, one image, one word.
 
 MAX_CHARS = 280
 OUTPUT_PATH = "/output/entry.txt"
